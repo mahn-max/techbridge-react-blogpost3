@@ -1,0 +1,20 @@
+
+.header {
+  justify-self: stretch;
+  background-color: #FFF;
+  color: #000;
+  margin-top: 0px;
+}
+
+.editPostButton, .createPostButton {
+  display: block;
+  background-color: #007BFF;
+  color: #FFF;
+  border-radius: 4px;
+  align-self: end;
+  justify-self: end;
+  padding: 4px;
+  margin: 15px;
+}
+
+
